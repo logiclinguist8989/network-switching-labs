@@ -220,4 +220,4 @@ The next lab will focus on creating VLANs, assigning switch ports, verifying VLA
 
 **Learning Approach:** Understand → Configure → Verify → Troubleshoot → Document
 
-**Project:** [Network Switching Labs](https://github.com/YOUR-USERNAME/network-switching-labs)
+**Project:** [Network Switching Labs](https://github.com/logiclinguist8989/network-switching-labs)
