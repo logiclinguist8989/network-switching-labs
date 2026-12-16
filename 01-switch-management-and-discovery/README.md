@@ -35,7 +35,7 @@ By completing this lab, I aimed to:
 
 The topology was created using Cisco Packet Tracer.
 
-![Day 01 Network Topology](topology.png)
+![Day 01 Network Topology](screenshots/topology.png)
 
 ### Devices Used
 
