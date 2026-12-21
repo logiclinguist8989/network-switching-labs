@@ -1,6 +1,3 @@
-Here is a Day 3 `README.md` that matches the structure, folder layout (`packet-tracer/`, `screenshots/`, `README.md`), and tone of your `logiclinguist8989/network-switching-labs` repository (specifically `01-switch-management-and-discovery/`), while incorporating your Day 3 lab details and screenshots (`topology.png`, `vlan-trunk-verify-1.png`, `vlan-trunk-verify-2.png`)[cite: 2, 3, 4].
-
-```markdown
 # Day 03: Access and Trunk Ports, VLAN Configuration
 Network Switching Labs | Cisco Packet Tracer | Beginner Level
 
