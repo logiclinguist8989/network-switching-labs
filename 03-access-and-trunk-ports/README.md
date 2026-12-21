@@ -123,9 +123,6 @@ show interfaces trunk
 ## 9. Conclusion
 This lab reinforced practical VLAN segmentation, access/trunk port configuration, dual-switch verification, and ICMP connectivity testing in Cisco Packet Tracer.
 
-Project: Network Switching Labs
-```
+**Learning Approach:** Understand → Configure → Verify → Troubleshoot → Document
 
-### Quick Upload Note for GitHub
-* Keep the exact folder casing (`screenshots/` and lowercase `.png` extensions) so GitHub renders every image.
-* If your `.pkt` file is currently in the lab root instead of `packet-tracer/`, either move it into `packet-tracer/` or update the path in Section 7.
+**Project:** [Network Switching Labs](https://github.com/logiclinguist8989/network-switching-labs)
